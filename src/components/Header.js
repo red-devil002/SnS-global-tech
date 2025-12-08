@@ -15,11 +15,11 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'Services', href: '#services' },
-    { name: 'Portfolio', href: '#portfolio' },
-    { name: 'About', href: '#about' },
-    { name: 'Contact', href: '#contact' }
+    { name: 'Home', href: '/' },
+    { name: 'Services', href: 'services' },
+    { name: 'Portfolio', href: 'portfolio' },
+    { name: 'About', href: 'aboutus' },
+    { name: 'Contact', href: 'contact' }
   ];
 
   return (
@@ -31,16 +31,16 @@ export default function Header() {
       }`}
     >
       {/* Neon glow line at top */}
-      <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent opacity-50"></div>
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-cyan-400 to-transparent opacity-50"></div>
       
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           
           {/* Logo */}
-          <div className="flex-shrink-0 group cursor-pointer">
+          <div className="shrink-0 group cursor-pointer">
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-lg opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
-              <h1 className="relative text-2xl font-extrabold bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
+              <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-lg opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
+              <h1 className="relative text-2xl font-extrabold bg-linear-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
                 S&S Global Tech
               </h1>
               <div className="text-[10px] text-cyan-400/60 font-mono tracking-widest mt-0.5">
@@ -66,7 +66,7 @@ export default function Header() {
                 <div className="absolute inset-0 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 border border-cyan-400/30"></div>
                 
                 {/* Bottom glow line */}
-                <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-gradient-to-r from-cyan-400 to-purple-500 group-hover:w-3/4 transition-all duration-300"></div>
+                <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-cyan-400 to-purple-500 group-hover:w-3/4 transition-all duration-300"></div>
               </a>
             ))}
           </div>
@@ -75,14 +75,14 @@ export default function Header() {
           <div className="hidden md:block">
             <button className="relative px-6 py-2.5 font-semibold text-sm text-white overflow-hidden group">
               {/* Animated gradient background */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 rounded-lg"></div>
+              <div className="absolute inset-0 bg-linear-to-r from-cyan-500 via-blue-500 to-purple-600 rounded-lg"></div>
               
               {/* Glow effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-lg blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 rounded-lg blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-300"></div>
               
               {/* Shine effect */}
               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
               </div>
               
               <span className="relative z-10 flex items-center gap-2">
@@ -122,8 +122,8 @@ export default function Header() {
             ))}
             <div className="px-4 pt-2">
               <button className="w-full relative px-6 py-3 font-semibold text-sm text-white overflow-hidden rounded-lg">
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-xl opacity-50"></div>
+                <div className="absolute inset-0 bg-linear-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
+                <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-xl opacity-50"></div>
                 <span className="relative z-10 flex items-center justify-center gap-2">
                   Get Free Quote
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -137,7 +137,7 @@ export default function Header() {
       </nav>
 
       {/* Bottom border glow */}
-      <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-purple-500/30 to-transparent"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-purple-500/30 to-transparent"></div>
     </header>
   );
 }

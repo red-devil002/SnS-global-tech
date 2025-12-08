@@ -1,6 +1,7 @@
 'use client'
 import React, { useEffect, useRef } from 'react';
 import { Globe2, Sparkles } from 'lucide-react';
+import Link from 'next/link';
 
 export default function HeroSection() {
     const canvasRef = useRef(null);
@@ -106,7 +107,7 @@ export default function HeroSection() {
     }, []);
   
     return (
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#000814] via-[#0A0F1F] to-[#000814]">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-linear-to-b from-[#000814] via-[#0A0F1F] to-[#000814]">
         {/* Animated background canvas */}
         <canvas
           ref={canvasRef}
@@ -123,19 +124,19 @@ export default function HeroSection() {
             <div className="space-y-8 animate-fadeInUp">
               {/* Cyber scan line effect */}
               <div className="relative inline-block">
-                <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-cyan-400 via-blue-500 to-purple-600 animate-pulse"></div>
+                <div className="absolute -left-4 top-0 w-1 h-full bg-linear-to-b from-cyan-400 via-blue-500 to-purple-600 animate-pulse"></div>
                 
                 <div className="space-y-4">
                   {/* Main Heading */}
                   <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight">
-                    <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
+                    <span className="bg-linear-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
                       Transforming
                     </span>
                     <br />
                     <span className="text-white">Businesses with</span>
                     <br />
                     <span className="relative inline-block">
-                      <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">
+                      <span className="bg-linear-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">
                         Intelligent
                       </span>
                       <Sparkles className="absolute -top-2 -right-8 w-6 h-6 text-cyan-400 animate-pulse" />
@@ -162,7 +163,7 @@ export default function HeroSection() {
   
               {/* Mission statement */}
               <div className="relative p-4 rounded-lg bg-white/5 backdrop-blur-sm border border-cyan-400/20">
-                <div className="absolute top-0 left-0 w-20 h-[2px] bg-gradient-to-r from-cyan-400 to-transparent"></div>
+                <div className="absolute top-0 left-0 w-20 h-0.5 bg-linear-to-r from-cyan-400 to-transparent"></div>
                 <p className="text-gray-300 text-sm leading-relaxed">
                   Our mission is simple — build smart digital systems that work, scale, and make your business easier to run.
                 </p>
@@ -172,10 +173,10 @@ export default function HeroSection() {
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 {/* Primary Button */}
                 <button className="relative px-8 py-4 font-bold text-white overflow-hidden rounded-lg group">
-                  <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
-                  <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-xl opacity-60 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="absolute inset-0 bg-linear-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
+                  <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-xl opacity-60 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                    <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                   </div>
                   <span className="relative z-10 flex items-center justify-center gap-2">
                     Get a Free Quote
@@ -186,15 +187,17 @@ export default function HeroSection() {
                 </button>
   
                 {/* Secondary Button */}
-                <button className="relative px-8 py-4 font-semibold text-cyan-400 overflow-hidden rounded-lg border-2 border-cyan-400/30 hover:border-cyan-400 group transition-all duration-300">
-                  <div className="absolute inset-0 bg-cyan-400/0 group-hover:bg-cyan-400/10 transition-colors duration-300"></div>
-                  <span className="relative z-10 flex items-center justify-center gap-2">
-                    Explore Services
-                    <svg className="w-5 h-5 group-hover:rotate-90 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </span>
-                </button>
+                <Link href="/services">
+                  <button className="relative px-8 py-4 font-semibold text-cyan-400 overflow-hidden rounded-lg border-2 border-cyan-400/30 hover:border-cyan-400 group transition-all duration-300">
+                    <div className="absolute inset-0 bg-cyan-400/0 group-hover:bg-cyan-400/10 transition-colors duration-300"></div>
+                    <span className="relative z-10 flex items-center justify-center gap-2">
+                      Explore Services
+                      <svg className="w-5 h-5 group-hover:rotate-90 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </span>
+                  </button>
+                </Link>
               </div>
             </div>
   
@@ -204,8 +207,8 @@ export default function HeroSection() {
                 
                 {/* Outer energy field */}
                 <div className="absolute inset-0">
-                  <div className="absolute inset-0 rounded-full bg-gradient-to-r from-cyan-400/20 to-purple-500/20 blur-[120px] animate-pulse"></div>
-                  <div className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-400/15 to-pink-500/15 blur-[100px] animate-pulse" style={{ animationDelay: '1.5s' }}></div>
+                  <div className="absolute inset-0 rounded-full bg-linear-to-r from-cyan-400/20 to-purple-500/20 blur-[120px] animate-pulse"></div>
+                  <div className="absolute inset-0 rounded-full bg-linear-to-br from-blue-400/15 to-pink-500/15 blur-[100px] animate-pulse" style={{ animationDelay: '1.5s' }}></div>
                 </div>
   
                 {/* Rotating outer rings */}
@@ -220,7 +223,7 @@ export default function HeroSection() {
                 <div className="absolute inset-8 rounded-full overflow-hidden group cursor-pointer hover:scale-105 transition-transform duration-700">
                   
                   {/* Background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-blue-500/5 to-purple-600/10 backdrop-blur-xl"></div>
+                  <div className="absolute inset-0 bg-linear-to-br from-cyan-500/10 via-blue-500/5 to-purple-600/10 backdrop-blur-xl"></div>
                   
                   {/* Wireframe grid */}
                   <div className="absolute inset-0">
@@ -229,7 +232,7 @@ export default function HeroSection() {
                       {[...Array(12)].map((_, i) => (
                         <div
                           key={`v-${i}`}
-                          className="absolute top-0 bottom-0 w-[1px] bg-gradient-to-b from-transparent via-cyan-400/30 to-transparent"
+                          className="absolute top-0 bottom-0 w-px bg-linear-to-b from-transparent via-cyan-400/30 to-transparent"
                           style={{ left: `${(i * 100) / 12}%` }}
                         />
                       ))}
@@ -243,7 +246,7 @@ export default function HeroSection() {
                         return (
                           <div
                             key={`h-${i}`}
-                            className="absolute left-1/2 -translate-x-1/2 h-[1px] bg-gradient-to-r from-transparent via-purple-400/40 to-transparent"
+                            className="absolute left-1/2 -translate-x-1/2 h-px bg-linear-to-r from-transparent via-purple-400/40 to-transparent"
                             style={{ 
                               top: `${pos}%`,
                               width: `${scale * 100}%`
@@ -299,7 +302,7 @@ export default function HeroSection() {
                     <div className="relative">
                       {/* Pulsing core */}
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="w-24 h-24 rounded-full bg-gradient-to-br from-cyan-400/30 to-purple-500/30 blur-xl animate-pulse"></div>
+                        <div className="w-24 h-24 rounded-full bg-linear-to-br from-cyan-400/30 to-purple-500/30 blur-xl animate-pulse"></div>
                       </div>
                       
                       {/* Main icon */}
@@ -326,11 +329,11 @@ export default function HeroSection() {
   
                   {/* Holographic scan effect */}
                   <div className="absolute inset-0 overflow-hidden">
-                    <div className="absolute top-0 left-0 right-0 h-3 bg-gradient-to-b from-cyan-400/40 to-transparent animate-scan-slow blur-sm"></div>
+                    <div className="absolute top-0 left-0 right-0 h-3 bg-linear-to-b from-cyan-400/40 to-transparent animate-scan-slow blur-sm"></div>
                   </div>
   
                   {/* Glass shine effect */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white/5 via-transparent to-transparent rounded-full"></div>
+                  <div className="absolute inset-0 bg-linear-to-br from-white/5 via-transparent to-transparent rounded-full"></div>
                   
                   {/* Border glow */}
                   <div className="absolute inset-0 rounded-full border border-cyan-400/20 shadow-inner shadow-cyan-400/10"></div>
@@ -338,34 +341,34 @@ export default function HeroSection() {
   
                 {/* Orbiting energy satellites */}
                 <div className="absolute inset-0 animate-spin-slow" style={{ animationDuration: '18s' }}>
-                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 shadow-lg shadow-cyan-400/50 blur-[1px]"></div>
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-linear-to-br from-cyan-400 to-blue-500 shadow-lg shadow-cyan-400/50 blur-[1px]"></div>
                 </div>
                 <div className="absolute inset-0 animate-reverse-spin" style={{ animationDuration: '22s' }}>
-                  <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-gradient-to-br from-purple-400 to-pink-500 shadow-lg shadow-purple-400/50 blur-[1px]"></div>
+                  <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-linear-to-br from-purple-400 to-pink-500 shadow-lg shadow-purple-400/50 blur-[1px]"></div>
                 </div>
   
                 {/* Enhanced info badges */}
                 <div className="absolute -top-8 -left-8 group">
-                  <div className="relative p-4 rounded-xl bg-gradient-to-br from-cyan-500/10 to-blue-500/10 backdrop-blur-md border border-cyan-400/30 shadow-lg shadow-cyan-400/20 animate-float hover:scale-110 transition-transform cursor-pointer">
-                    <div className="absolute inset-0 bg-gradient-to-br from-cyan-400/0 to-cyan-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">99.9%</div>
+                  <div className="relative p-4 rounded-xl bg-linear-to-br from-cyan-500/10 to-blue-500/10 backdrop-blur-md border border-cyan-400/30 shadow-lg shadow-cyan-400/20 animate-float hover:scale-110 transition-transform cursor-pointer">
+                    <div className="absolute inset-0 bg-linear-to-br from-cyan-400/0 to-cyan-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div className="text-2xl font-bold bg-linear-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">99.9%</div>
                     <div className="text-xs font-mono text-cyan-300/80 mt-1">Uptime</div>
                     <div className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-cyan-400 animate-ping"></div>
                   </div>
                 </div>
                 
                 <div className="absolute -bottom-8 -right-8 group">
-                  <div className="relative p-4 rounded-xl bg-gradient-to-br from-purple-500/10 to-pink-500/10 backdrop-blur-md border border-purple-400/30 shadow-lg shadow-purple-400/20 animate-float-delayed hover:scale-110 transition-transform cursor-pointer">
-                    <div className="absolute inset-0 bg-gradient-to-br from-purple-400/0 to-purple-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                    <div className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">24/7</div>
+                  <div className="relative p-4 rounded-xl bg-linear-to-br from-purple-500/10 to-pink-500/10 backdrop-blur-md border border-purple-400/30 shadow-lg shadow-purple-400/20 animate-float-delayed hover:scale-110 transition-transform cursor-pointer">
+                    <div className="absolute inset-0 bg-linear-to-br from-purple-400/0 to-purple-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div className="text-2xl font-bold bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">24/7</div>
                     <div className="text-xs font-mono text-purple-300/80 mt-1">Support</div>
                     <div className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-purple-400 animate-ping"></div>
                   </div>
                 </div>
   
                 <div className="absolute top-1/2 -translate-y-1/2 -left-12 group">
-                  <div className="relative p-4 rounded-xl bg-gradient-to-br from-blue-500/10 to-cyan-500/10 backdrop-blur-md border border-blue-400/30 shadow-lg shadow-blue-400/20 animate-float hover:scale-110 transition-transform cursor-pointer" style={{ animationDelay: '0.5s' }}>
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-400/0 to-blue-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                  <div className="relative p-4 rounded-xl bg-linear-to-br from-blue-500/10 to-cyan-500/10 backdrop-blur-md border border-blue-400/30 shadow-lg shadow-blue-400/20 animate-float hover:scale-110 transition-transform cursor-pointer" style={{ animationDelay: '0.5s' }}>
+                    <div className="absolute inset-0 bg-linear-to-br from-blue-400/0 to-blue-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
                     <div className="flex items-center gap-2">
                       <Globe2 className="w-5 h-5 text-blue-400" />
                       <div>
@@ -377,8 +380,8 @@ export default function HeroSection() {
                 </div>
   
                 <div className="absolute top-1/2 -translate-y-1/2 -right-12 group">
-                  <div className="relative p-4 rounded-xl bg-gradient-to-br from-pink-500/10 to-purple-500/10 backdrop-blur-md border border-pink-400/30 shadow-lg shadow-pink-400/20 animate-float-delayed hover:scale-110 transition-transform cursor-pointer">
-                    <div className="absolute inset-0 bg-gradient-to-br from-pink-400/0 to-pink-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                  <div className="relative p-4 rounded-xl bg-linear-to-br from-pink-500/10 to-purple-500/10 backdrop-blur-md border border-pink-400/30 shadow-lg shadow-pink-400/20 animate-float-delayed hover:scale-110 transition-transform cursor-pointer">
+                    <div className="absolute inset-0 bg-linear-to-br from-pink-400/0 to-pink-400/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
                     <div className="flex items-center gap-2">
                       <Sparkles className="w-5 h-5 text-pink-400" />
                       <div>
@@ -394,7 +397,7 @@ export default function HeroSection() {
         </div>
   
         {/* Bottom gradient fade */}
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#000814] to-transparent"></div>
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-linear-to-t from-[#000814] to-transparent"></div>
   
         {/* CSS Animations */}
         <style jsx>{`
