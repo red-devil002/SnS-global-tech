@@ -26,7 +26,7 @@ export default function ServicesPage() {
         "Modern Frameworks"
       ],
       color: "cyan",
-      gradient: "from-cyan-400 to-blue-500"
+      linear: "from-cyan-400 to-blue-500"
     },
     {
       category: 'web',
@@ -40,7 +40,7 @@ export default function ServicesPage() {
         "Analytics Integration"
       ],
       color: "purple",
-      gradient: "from-purple-400 to-pink-500"
+      linear: "from-purple-400 to-pink-500"
     },
     {
       category: 'web',
@@ -54,7 +54,7 @@ export default function ServicesPage() {
         "Design Systems"
       ],
       color: "blue",
-      gradient: "from-blue-400 to-cyan-500"
+      linear: "from-blue-400 to-cyan-500"
     },
     {
       category: 'web',
@@ -68,7 +68,7 @@ export default function ServicesPage() {
         "Content Migration"
       ],
       color: "pink",
-      gradient: "from-pink-400 to-purple-500"
+      linear: "from-pink-400 to-purple-500"
     },
     {
       category: 'web',
@@ -82,7 +82,7 @@ export default function ServicesPage() {
         "Marketing Tools"
       ],
       color: "green",
-      gradient: "from-green-400 to-emerald-500"
+      linear: "from-green-400 to-emerald-500"
     },
     // Integration Services
     {
@@ -97,7 +97,7 @@ export default function ServicesPage() {
         "Fraud Detection"
       ],
       color: "orange",
-      gradient: "from-orange-400 to-red-500"
+      linear: "from-orange-400 to-red-500"
     },
     {
       category: 'integration',
@@ -111,7 +111,7 @@ export default function ServicesPage() {
         "Custom Endpoints"
       ],
       color: "cyan",
-      gradient: "from-cyan-400 to-blue-500"
+      linear: "from-cyan-400 to-blue-500"
     },
     {
       category: 'integration',
@@ -125,7 +125,7 @@ export default function ServicesPage() {
         "Custom CRM Setup"
       ],
       color: "purple",
-      gradient: "from-purple-400 to-pink-500"
+      linear: "from-purple-400 to-pink-500"
     },
     {
       category: 'integration',
@@ -139,7 +139,7 @@ export default function ServicesPage() {
         "Mobile Access"
       ],
       color: "blue",
-      gradient: "from-blue-400 to-cyan-500"
+      linear: "from-blue-400 to-cyan-500"
     },
     {
       category: 'integration',
@@ -153,37 +153,9 @@ export default function ServicesPage() {
         "Error Handling"
       ],
       color: "pink",
-      gradient: "from-pink-400 to-purple-500"
+      linear: "from-pink-400 to-purple-500"
     },
     // Automation Services
-    {
-      category: 'automation',
-      icon: <GitBranch className="w-8 h-8" />,
-      title: "Zapier Automation",
-      description: "Connect apps and automate tasks using powerful Zapier workflows.",
-      features: [
-        "5000+ App Connections",
-        "Multi-step Zaps",
-        "Custom Filters",
-        "Schedule Triggers"
-      ],
-      color: "orange",
-      gradient: "from-orange-400 to-red-500"
-    },
-    {
-      category: 'automation',
-      icon: <Workflow className="w-8 h-8" />,
-      title: "Make.com Workflows",
-      description: "Advanced workflow automation for business operations.",
-      features: [
-        "Visual Builder",
-        "Complex Scenarios",
-        "Data Processing",
-        "Error Recovery"
-      ],
-      color: "cyan",
-      gradient: "from-cyan-400 to-blue-500"
-    },
     {
       category: 'automation',
       icon: <Bot className="w-8 h-8" />,
@@ -196,21 +168,7 @@ export default function ServicesPage() {
         "Content Generation"
       ],
       color: "purple",
-      gradient: "from-purple-400 to-pink-500"
-    },
-    {
-      category: 'automation',
-      icon: <Cloud className="w-8 h-8" />,
-      title: "Data Syncing",
-      description: "Ensure your platforms stay updated with real‑time data synchronization.",
-      features: [
-        "Real-time Sync",
-        "Bi-directional Updates",
-        "Conflict Resolution",
-        "Data Validation"
-      ],
-      color: "blue",
-      gradient: "from-blue-400 to-cyan-500"
+      linear: "from-purple-400 to-pink-500"
     },
     {
       category: 'automation',
@@ -224,7 +182,7 @@ export default function ServicesPage() {
         "ROI Reports"
       ],
       color: "green",
-      gradient: "from-green-400 to-emerald-500"
+      linear: "from-green-400 to-emerald-500"
     }
   ];
 
@@ -248,7 +206,7 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-[#000814]">
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-b from-[#0A0F1F] to-[#000814] overflow-hidden">
+      <section className="relative pt-32 pb-20 bg-linear-to-b from-[#0A0F1F] to-[#000814] overflow-hidden">
         {/* Background effects */}
         <div className="absolute inset-0">
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-400/5 rounded-full blur-[120px] animate-pulse"></div>
@@ -259,8 +217,8 @@ export default function ServicesPage() {
         <div className="absolute inset-0 opacity-5">
           <div className="absolute inset-0" style={{
             backgroundImage: `
-              linear-gradient(rgba(10, 239, 255, 0.3) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(168, 85, 247, 0.3) 1px, transparent 1px)
+              linear-linear(rgba(10, 239, 255, 0.3) 1px, transparent 1px),
+              linear-linear(90deg, rgba(168, 85, 247, 0.3) 1px, transparent 1px)
             `,
             backgroundSize: '60px 60px'
           }}></div>
@@ -271,8 +229,8 @@ export default function ServicesPage() {
           {/* Badge */}
           <div className="inline-block mb-6">
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 blur-xl"></div>
-              <div className="relative flex items-center gap-3 px-6 py-3 rounded-full bg-gradient-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-400/30 backdrop-blur-md">
+              <div className="absolute inset-0 bg-linear-to-r from-cyan-500/20 to-purple-500/20 blur-xl"></div>
+              <div className="relative flex items-center gap-3 px-6 py-3 rounded-full bg-linear-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-400/30 backdrop-blur-md">
                 <div className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></div>
                 <span className="text-sm font-mono text-cyan-300 tracking-wider">OUR SERVICES</span>
               </div>
@@ -281,7 +239,7 @@ export default function ServicesPage() {
 
           {/* Page Title */}
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-8 leading-tight">
-            <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text text-transparent">
               Our Services
             </span>
           </h1>
@@ -294,8 +252,8 @@ export default function ServicesPage() {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
             {[
-              { value: "15+", label: "Services" },
-              { value: "50+", label: "Projects" },
+              { value: "10+", label: "Services" },
+              { value: "5+", label: "Projects" },
               { value: "98%", label: "Satisfaction" },
               { value: "24/7", label: "Support" }
             ].map((stat, index) => (
@@ -303,7 +261,7 @@ export default function ServicesPage() {
                 key={index}
                 className="p-4 rounded-xl bg-white/5 backdrop-blur-md border border-white/10"
               >
-                <div className="text-3xl font-extrabold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-1">
+                <div className="text-3xl font-extrabold bg-linear-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-1">
                   {stat.value}
                 </div>
                 <div className="text-sm text-gray-400">
@@ -331,8 +289,8 @@ export default function ServicesPage() {
               >
                 {activeCategory === category.id && (
                   <>
-                    <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-xl"></div>
-                    <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-lg opacity-50 rounded-xl"></div>
+                    <div className="absolute inset-0 bg-linear-to-r from-cyan-500 to-purple-600 rounded-xl"></div>
+                    <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-lg opacity-50 rounded-xl"></div>
                   </>
                 )}
                 {activeCategory !== category.id && (
@@ -369,7 +327,7 @@ export default function ServicesPage() {
                   <h2 className="text-4xl font-extrabold text-white mb-3">
                     {categoryTitles[cat]}
                   </h2>
-                  <div className="h-1 w-24 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full"></div>
+                  <div className="h-1 w-24 bg-linear-to-r from-cyan-400 to-purple-500 rounded-full"></div>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -382,30 +340,30 @@ export default function ServicesPage() {
                         className="group relative"
                       >
                         {/* Glow effect */}
-                        <div className={`absolute -inset-1 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-500 rounded-2xl`}></div>
+                        <div className={`absolute -inset-1 bg-linear-to-br ${service.linear} opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-500 rounded-2xl`}></div>
                         
                         {/* Card */}
-                        <div className="relative h-full p-8 rounded-2xl bg-gradient-to-br from-white/[0.07] to-white/[0.02] backdrop-blur-xl border border-white/10 group-hover:border-white/30 transition-all duration-500 overflow-hidden">
+                        <div className="relative h-full p-8 rounded-2xl bg-linear-to-br from-white/[0.07] to-white/2 backdrop-blur-xl border border-white/10 group-hover:border-white/30 transition-all duration-500 overflow-hidden">
                           
                           {/* Scan line */}
                           <div className="absolute inset-0 overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                            <div className={`absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r ${service.gradient} animate-scan-down blur-sm`}></div>
+                            <div className={`absolute top-0 left-0 right-0 h-0.5 bg-linear-to-r ${service.linear} animate-scan-down blur-sm`}></div>
                           </div>
 
                           {/* Icon */}
                           <div className="relative mb-6">
-                            <div className={`inline-flex p-4 rounded-xl bg-gradient-to-br from-white/5 to-white/[0.02] border ${colorClasses} backdrop-blur-sm group-hover:scale-110 transition-transform duration-500`}>
+                            <div className={`inline-flex p-4 rounded-xl bg-linear-to-br from-white/5 to-white/2 border ${colorClasses} backdrop-blur-sm group-hover:scale-110 transition-transform duration-500`}>
                               <div className={colorClasses.split(' ')[0]}>
                                 {service.icon}
                               </div>
                             </div>
                             
                             {/* Floating particle */}
-                            <div className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-gradient-to-r opacity-0 group-hover:opacity-100 animate-ping" style={{ background: `linear-gradient(to right, ${service.gradient})` }}></div>
+                            <div className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-linear-to-r opacity-0 group-hover:opacity-100 animate-ping" style={{ background: `linear-linear(to right, ${service.linear})` }}></div>
                           </div>
 
                           {/* Title */}
-                          <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:bg-clip-text group-hover:from-cyan-400 group-hover:to-purple-400 transition-all duration-300">
+                          <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-linear-to-r group-hover:bg-clip-text group-hover:from-cyan-400 group-hover:to-purple-400 transition-all duration-300">
                             {service.title}
                           </h3>
 
@@ -418,7 +376,7 @@ export default function ServicesPage() {
                           <ul className="space-y-2 mb-6">
                             {service.features.map((feature, i) => (
                               <li key={i} className="flex items-center gap-2 text-sm text-gray-400">
-                                <CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />
+                                <CheckCircle className="w-4 h-4 text-green-400 shrink-0" />
                                 <span>{feature}</span>
                               </li>
                             ))}
@@ -431,7 +389,7 @@ export default function ServicesPage() {
                           </button>
 
                           {/* Bottom accent */}
-                          <div className={`absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r ${service.gradient} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl`}></div>
+                          <div className={`absolute bottom-0 left-0 right-0 h-1 bg-linear-to-r ${service.linear} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl`}></div>
                         </div>
                       </div>
                     );
@@ -444,7 +402,7 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="relative py-20 bg-gradient-to-b from-[#000814] to-[#0A0F1F]">
+      <section className="relative py-20 bg-linear-to-b from-[#000814] to-[#0A0F1F]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl sm:text-5xl font-extrabold mb-6">
             <span className="text-white">Ready to Get Started?</span>
@@ -453,8 +411,8 @@ export default function ServicesPage() {
             Let's discuss how our services can help transform your business.
           </p>
           <button className="relative px-10 py-5 font-bold text-lg text-white overflow-hidden rounded-2xl group">
-            <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
-            <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-2xl opacity-60 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="absolute inset-0 bg-linear-to-r from-cyan-500 via-blue-500 to-purple-600"></div>
+            <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-2xl opacity-60 group-hover:opacity-100 transition-opacity duration-300"></div>
             <span className="relative z-10 flex items-center justify-center gap-3">
               Get Free Consultation
               <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform duration-300" />

@@ -1,6 +1,7 @@
 'use client'
 import React, { useState } from 'react';
 import { ExternalLink, Code, Sparkles, ArrowRight } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Portfolio() {
   const [activeFilter, setActiveFilter] = useState('all');
@@ -13,6 +14,7 @@ export default function Portfolio() {
       description: "Modern e-commerce solution with seamless checkout and inventory management",
       tags: ["Next.js", "Stripe", "TailwindCSS"],
       image: "https://images.unsplash.com/photo-1661956602116-aa6865609028?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "cyan"
     },
     {
@@ -22,6 +24,7 @@ export default function Portfolio() {
       description: "Intelligent workflow automation system with AI-powered insights",
       tags: ["React", "AI/ML", "API Integration"],
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "purple"
     },
     {
@@ -31,6 +34,7 @@ export default function Portfolio() {
       description: "Complete website transformation for a global consulting firm",
       tags: ["WordPress", "UI/UX", "SEO"],
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "blue"
     },
     {
@@ -40,6 +44,7 @@ export default function Portfolio() {
       description: "Seamless HubSpot and Salesforce integration with custom workflows",
       tags: ["API", "Zapier", "CRM"],
       image: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "pink"
     },
     {
@@ -49,6 +54,7 @@ export default function Portfolio() {
       description: "High-converting landing page with interactive animations",
       tags: ["React", "Framer Motion", "A/B Testing"],
       image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "green"
     },
     {
@@ -58,6 +64,7 @@ export default function Portfolio() {
       description: "Multi-gateway payment solution with fraud detection",
       tags: ["Stripe", "PayPal", "Security"],
       image: "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&q=80",
+      url: "https://github.com/red-devil002/YumYard",
       color: "orange"
     }
   ];
@@ -86,7 +93,7 @@ export default function Portfolio() {
   };
 
   return (
-    <section className="relative py-24 bg-gradient-to-b from-[#000814] via-[#0A0F1F] to-[#000814] overflow-hidden">
+    <section className="relative py-24 bg-linear-to-b from-[#000814] via-[#0A0F1F] to-[#000814] overflow-hidden">
       {/* Background effects */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute top-1/4 left-0 w-96 h-96 bg-cyan-400/10 rounded-full blur-[120px] animate-pulse"></div>
@@ -108,7 +115,7 @@ export default function Portfolio() {
           </div>
           
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-            <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-purple-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-blue-400 via-cyan-400 to-purple-500 bg-clip-text text-transparent">
               Recent Projects &
             </span>
             <br />
@@ -134,8 +141,8 @@ export default function Portfolio() {
             >
               {activeFilter === filter.id && (
                 <>
-                  <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-full"></div>
-                  <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 blur-lg opacity-50 rounded-full"></div>
+                  <div className="absolute inset-0 bg-linear-to-r from-cyan-500 to-purple-600 rounded-full"></div>
+                  <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-purple-500 blur-lg opacity-50 rounded-full"></div>
                 </>
               )}
               {activeFilter !== filter.id && (
@@ -159,8 +166,8 @@ export default function Portfolio() {
                 
                 {/* Image Container */}
                 <div className="relative h-64 overflow-hidden">
-                  {/* Gradient overlay */}
-                  <div className={`absolute inset-0 bg-gradient-to-br ${getColorClasses(project.color)} opacity-20 group-hover:opacity-30 transition-opacity duration-500 z-10`}></div>
+                  {/* linear overlay */}
+                  <div className={`absolute inset-0 bg-linear-to-br ${getColorClasses(project.color)} opacity-20 group-hover:opacity-30 transition-opacity duration-500 z-10`}></div>
                   
                   {/* Image */}
                   <img 
@@ -171,17 +178,22 @@ export default function Portfolio() {
                   
                   {/* Overlay icons */}
                   <div className="absolute top-4 right-4 z-20 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <div className="p-2 rounded-lg bg-black/50 backdrop-blur-md border border-white/20 hover:bg-black/70 transition-colors">
-                      <ExternalLink className="w-4 h-4 text-white" />
-                    </div>
-                    <div className="p-2 rounded-lg bg-black/50 backdrop-blur-md border border-white/20 hover:bg-black/70 transition-colors">
-                      <Code className="w-4 h-4 text-white" />
-                    </div>
+                    <Link href={project.url} target="_blank">
+                      <div className="p-2 rounded-lg bg-black/50 backdrop-blur-md border border-white/20 hover:bg-black/70 transition-colors">
+                        <ExternalLink className="w-4 h-4 text-white" />
+                      </div>
+                    </Link>
+
+                    <Link href={project.url} target="_blank">
+                      <div className="p-2 rounded-lg bg-black/50 backdrop-blur-md border border-white/20 hover:bg-black/70 transition-colors">
+                        <Code className="w-4 h-4 text-white" />
+                      </div>
+                    </Link>
                   </div>
 
                   {/* Category badge */}
                   <div className="absolute top-4 left-4 z-20">
-                    <div className={`px-3 py-1 rounded-full bg-gradient-to-r ${getColorClasses(project.color)} text-white text-xs font-bold backdrop-blur-sm`}>
+                    <div className={`px-3 py-1 rounded-full bg-linear-to-r ${getColorClasses(project.color)} text-white text-xs font-bold backdrop-blur-sm`}>
                       {project.category.toUpperCase()}
                     </div>
                   </div>
@@ -189,7 +201,7 @@ export default function Portfolio() {
 
                 {/* Content */}
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:bg-clip-text group-hover:from-cyan-400 group-hover:to-purple-400 transition-all duration-300">
+                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-transparent group-hover:bg-linear-to-r group-hover:bg-clip-text group-hover:from-cyan-400 group-hover:to-purple-400 transition-all duration-300">
                     {project.title}
                   </h3>
                   
@@ -210,26 +222,29 @@ export default function Portfolio() {
                   </div>
 
                   {/* View Project Link */}
-                  <div className={`flex items-center gap-2 text-sm font-semibold bg-gradient-to-r ${getColorClasses(project.color)} bg-clip-text text-transparent group-hover:gap-3 transition-all duration-300`}>
-                    <span>View Project</span>
-                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                  </div>
+                  <Link href={project.url} target="_blank">
+                    <div className={`flex items-center gap-2 text-sm font-semibold bg-linear-to-r ${getColorClasses(project.color)} bg-clip-text text-transparent group-hover:gap-3 transition-all duration-300 cursor-pointer`}>
+                      <span>View Project</span>
+                      <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
+                    </div>
+                  </Link>
                 </div>
 
                 {/* Bottom glow line */}
-                <div className={`absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r ${getColorClasses(project.color)} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
+                <div className={`absolute bottom-0 left-0 right-0 h-0.5 bg-linear-to-r ${getColorClasses(project.color)} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
               </div>
             </div>
           ))}
         </div>
 
         {/* View All Projects CTA */}
+        <Link href="/portfolio">
         <div className="text-center mt-16">
           <button className="relative px-8 py-4 font-bold text-white overflow-hidden rounded-lg group">
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-500 via-cyan-500 to-purple-600"></div>
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 blur-xl opacity-50 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="absolute inset-0 bg-linear-to-r from-blue-500 via-cyan-500 to-purple-600"></div>
+            <div className="absolute inset-0 bg-linear-to-r from-blue-400 to-purple-500 blur-xl opacity-50 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+              <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
             </div>
             <span className="relative z-10 flex items-center justify-center gap-2">
               View All Projects
@@ -237,6 +252,7 @@ export default function Portfolio() {
             </span>
           </button>
         </div>
+        </Link>
       </div>
     </section>
   );

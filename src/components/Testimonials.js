@@ -84,7 +84,7 @@ export default function Testimonials() {
 
       {/* Dotted pattern */}
       <div className="absolute inset-0 opacity-5" style={{
-        backgroundImage: 'radial-gradient(circle, rgba(10, 239, 255, 0.3) 1px, transparent 1px)',
+        backgroundImage: 'radial-linear(circle, rgba(10, 239, 255, 0.3) 1px, transparent 1px)',
         backgroundSize: '40px 40px'
       }}></div>
 
@@ -94,8 +94,8 @@ export default function Testimonials() {
         <div className="text-center mb-16">
           <div className="inline-block mb-6">
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 blur-xl"></div>
-              <div className="relative flex items-center gap-3 px-6 py-3 rounded-full bg-gradient-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-400/30 backdrop-blur-md">
+              <div className="absolute inset-0 bg-linear-to-r from-cyan-500/20 to-purple-500/20 blur-xl"></div>
+              <div className="relative flex items-center gap-3 px-6 py-3 rounded-full bg-linear-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-400/30 backdrop-blur-md">
                 <Star className="w-4 h-4 text-cyan-400 fill-cyan-400" />
                 <span className="text-sm font-mono text-cyan-300 tracking-wider">TESTIMONIALS</span>
                 <Star className="w-4 h-4 text-purple-400 fill-purple-400" />
@@ -105,7 +105,7 @@ export default function Testimonials() {
           
           <h2 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-8 leading-tight">
             <span className="text-white">What Our </span>
-            <span className="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
               Clients Say
             </span>
           </h2>
@@ -121,17 +121,17 @@ export default function Testimonials() {
             
             {/* Large Quote Icon */}
             <div className="absolute -top-8 left-1/2 -translate-x-1/2 z-0">
-              <Quote className={`w-32 h-32 bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent opacity-10`} />
+              <Quote className={`w-32 h-32 bg-linear-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent opacity-10`} />
             </div>
 
             {/* Testimonial Card */}
-            <div className="relative p-12 rounded-3xl bg-gradient-to-br from-white/[0.08] to-white/[0.03] backdrop-blur-xl border border-white/10 shadow-2xl">
+            <div className="relative p-12 rounded-3xl bg-linear-to-br from-white/8 to-white/3 backdrop-blur-xl border border-white/10 shadow-2xl">
               
               {/* Animated glow */}
-              <div className={`absolute inset-0 bg-gradient-to-br ${getColorClasses(currentTestimonial.color)} opacity-0 group-hover:opacity-5 rounded-3xl blur-2xl transition-opacity duration-700`}></div>
+              <div className={`absolute inset-0 bg-linear-to-br ${getColorClasses(currentTestimonial.color)} opacity-0 group-hover:opacity-5 rounded-3xl blur-2xl transition-opacity duration-700`}></div>
               
               {/* Top accent line */}
-              <div className={`absolute top-0 left-1/4 right-1/4 h-1 bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} rounded-t-3xl`}></div>
+              <div className={`absolute top-0 left-1/4 right-1/4 h-1 bg-linear-to-r ${getColorClasses(currentTestimonial.color)} rounded-t-3xl`}></div>
 
               <div className="relative z-10">
                 
@@ -140,7 +140,7 @@ export default function Testimonials() {
                   {[...Array(currentTestimonial.rating)].map((_, i) => (
                     <Star 
                       key={i} 
-                      className={`w-6 h-6 bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent fill-current`}
+                      className={`w-6 h-6 bg-linear-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent fill-current`}
                       style={{ animationDelay: `${i * 0.1}s` }}
                     />
                   ))}
@@ -155,14 +155,14 @@ export default function Testimonials() {
                 <div className="flex items-center justify-center gap-6">
                   {/* Avatar with glow */}
                   <div className="relative">
-                    <div className={`absolute inset-0 bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} rounded-full blur-xl opacity-50`}></div>
+                    <div className={`absolute inset-0 bg-linear-to-r ${getColorClasses(currentTestimonial.color)} rounded-full blur-xl opacity-50`}></div>
                     <img 
                       src={currentTestimonial.image}
                       alt={currentTestimonial.name}
                       className="relative w-20 h-20 rounded-full border-2 border-white/20 object-cover"
                     />
                     {/* Verified badge */}
-                    <div className={`absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} flex items-center justify-center border-2 border-[#000814]`}>
+                    <div className={`absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-linear-to-r ${getColorClasses(currentTestimonial.color)} flex items-center justify-center border-2 border-[#000814]`}>
                       <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
@@ -173,7 +173,7 @@ export default function Testimonials() {
                     <h4 className="text-xl font-bold text-white mb-1">
                       {currentTestimonial.name}
                     </h4>
-                    <p className={`text-sm font-semibold bg-gradient-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent`}>
+                    <p className={`text-sm font-semibold bg-linear-to-r ${getColorClasses(currentTestimonial.color)} bg-clip-text text-transparent`}>
                       {currentTestimonial.role}
                     </p>
                     <p className="text-sm text-gray-400">
@@ -190,7 +190,7 @@ export default function Testimonials() {
                 onClick={prevTestimonial}
                 className="group relative p-4 rounded-full bg-white/5 backdrop-blur-md border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-110"
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-blue-500 opacity-0 group-hover:opacity-10 rounded-full transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-linear-to-r from-cyan-400 to-blue-500 opacity-0 group-hover:opacity-10 rounded-full transition-opacity duration-300"></div>
                 <ChevronLeft className="w-6 h-6 text-gray-400 group-hover:text-cyan-400 transition-colors duration-300" />
               </button>
 
@@ -202,7 +202,7 @@ export default function Testimonials() {
                     onClick={() => setCurrentIndex(index)}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       index === currentIndex 
-                        ? `w-8 bg-gradient-to-r ${getColorClasses(currentTestimonial.color)}` 
+                        ? `w-8 bg-linear-to-r ${getColorClasses(currentTestimonial.color)}` 
                         : 'w-2 bg-white/20 hover:bg-white/40'
                     }`}
                   />
@@ -213,7 +213,7 @@ export default function Testimonials() {
                 onClick={nextTestimonial}
                 className="group relative p-4 rounded-full bg-white/5 backdrop-blur-md border border-white/10 hover:border-purple-400/50 transition-all duration-300 hover:scale-110"
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-purple-400 to-pink-500 opacity-0 group-hover:opacity-10 rounded-full transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-linear-to-r from-purple-400 to-pink-500 opacity-0 group-hover:opacity-10 rounded-full transition-opacity duration-300"></div>
                 <ChevronRight className="w-6 h-6 text-gray-400 group-hover:text-purple-400 transition-colors duration-300" />
               </button>
             </div>
@@ -229,7 +229,7 @@ export default function Testimonials() {
               onClick={() => setCurrentIndex(index)}
             >
               {/* Glow effect */}
-              <div className={`absolute inset-0 bg-gradient-to-br ${getColorClasses(testimonial.color)} opacity-0 group-hover:opacity-5 rounded-xl transition-opacity duration-500`}></div>
+              <div className={`absolute inset-0 bg-linear-to-br ${getColorClasses(testimonial.color)} opacity-0 group-hover:opacity-5 rounded-xl transition-opacity duration-500`}></div>
               
               <div className="relative">
                 {/* Mini stars */}
@@ -263,7 +263,7 @@ export default function Testimonials() {
               </div>
 
               {/* Bottom accent */}
-              <div className={`absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r ${getColorClasses(testimonial.color)} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-xl`}></div>
+              <div className={`absolute bottom-0 left-0 right-0 h-1 bg-linear-to-r ${getColorClasses(testimonial.color)} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-xl`}></div>
             </div>
           ))}
         </div>
